@@ -11,6 +11,7 @@ Our social profile
 - [Facebook page link](https://www.facebook.com/cluj.javascripters/)
 
 Official policy for dealing with: 
+
 1. Sponsors - is someone want's  to help out, what can we offer
 
 2. Recruiters - what do we normally tell recruiters if they ever reach our group/github repos/pages etc
