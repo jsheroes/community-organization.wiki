@@ -1,0 +1,14 @@
+Main ideas (draft)
+
+* Official Logo
+- Where can we host the logo/email signature materials for every member of organisation to use in the future?
+
+* Our social profile
+- Facebook page link
+
+* Official policy for dealing with 
+1. Sponsors - is someone want's  to help out, what can we offer
+2. Recruiters - what do we normally tell recruiters if they ever reach our group/github repos/pages etc
+3. Job offers - if an employer (not recruiter) want's to post a job offer, what can we do about it
+
+* 
