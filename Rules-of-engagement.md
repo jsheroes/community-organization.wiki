@@ -4,7 +4,9 @@ Main ideas (draft)
 - Where can we host the logo/email signature materials for every member of organisation to use in the future?
 
 * Our social profile
-- Facebook page link
+- [Facebook group link](https://www.facebook.com/groups/clujsers)
+- [Twitter link] (https://twitter.com/clujsers)
+- [Facebook page link](https://www.facebook.com/cluj.javascripters/)
 
 * Official policy for dealing with 
 1. Sponsors - is someone want's  to help out, what can we offer
