@@ -3,7 +3,7 @@ Main ideas (draft)
 Official Logo
 - Where can we host the logo/email signature materials for every member of organisation to use in the future?
 - [Clujsers Logo with dark background](https://drive.google.com/open?id=0B7qGQDTtOHlgZGNFYmR1ZjlCTDg)
-
+- [Clujsers Logo with white backgorund](https://raw.githubusercontent.com/cluj-javascripters/cluj-javascripters.github.io/master/img/cluJSers-logo-black-big.png)
 
 Our social profile
 - [Facebook group link](https://www.facebook.com/groups/clujsers)
