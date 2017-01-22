@@ -11,7 +11,8 @@ Our social profile
 
 Official policy for dealing with: 
 
-1. Sponsors - is someone want's  to help out, what can we offer
+1. Sponsors & Partners
+We are open for partnerships with companies or other organizations. We do not advertise jobs or similar activities, but we can promote technology based events on our social media channels. For meetup locations, we are open to all companies who want to host our events. Check out [this thread](https://github.com/cluj-javascripters/community-organization/issues/2) for more information on meetup locations
 
 2. Recruiters 
 
